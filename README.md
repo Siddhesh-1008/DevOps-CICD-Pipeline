@@ -1,6 +1,6 @@
 # DevOps CI/CD Pipeline – Static Website Deployment
 
-This repository contains an adapted copy of the **Staticfiles-CICD** project, originally published by [saran02-Git](https://github.com/saran02-Git/Staticfiles-CICD). The original project and implementation are credited to the upstream author. This repository is maintained by [Siddhesh-1008](https://github.com/Siddhesh-1008) for study and interview preparation.
+This repository contains a customized DevOps CI/CD project for static website containerization and Kubernetes deployment. It is maintained by [Siddhesh-1008](https://github.com/Siddhesh-1008) for learning and interview preparation. The implementation is adapted from an existing public project; original work remains attributed to its creator, and this repository does not claim sole authorship.
 
 ## Project overview
 
@@ -24,7 +24,7 @@ Terraform configuration in `terraform/` separately describes AWS infrastructure 
 - **Web server:** Nginx
 - **Application artifact:** Static frontend files under `dist/`
 
-The upstream README also mentions Amazon EKS, Docker Hub, Grafana, and Prometheus in its described workflow. Those services are not fully configured by the files in this repository, so treat them as upstream project context rather than verified components of this copy.
+Amazon EKS, Docker Hub, Grafana, and Prometheus are mentioned in the source project's documentation; their presence should not be interpreted as proof that they are configured or operational in this repository.
 
 ## Upstream project structure (reference)
 
@@ -59,12 +59,10 @@ The following describes the upstream project layout; not all of these files have
 - Configure the Jenkins credential ID `docker-creds` with appropriate registry credentials before any pipeline execution.
 - Review AWS region, AMI, instance type, key pair, and security-group ingress rules before using the Terraform files.
 - The Terraform configuration currently allows SSH, Jenkins HTTP, and HTTP ingress from `0.0.0.0/0`. Restrict these CIDR ranges before any real deployment.
-- The upstream Terraform state backup is intentionally not included. Terraform state files should not be committed to source control.
+- The Terraform state backup is intentionally not included. Terraform state files should not be committed to source control.
 
 ## Attribution
 
-- **Upstream DevOps repository:** [saran02-Git/Staticfiles-CICD](https://github.com/saran02-Git/Staticfiles-CICD)
-- **Original application source referenced upstream:** [Vennilavanguvi/Trend](https://github.com/Vennilavanguvi/Trend)
-- **Customized repository:** [Siddhesh-1008/DevOps-CICD-Pipeline](https://github.com/Siddhesh-1008/DevOps-CICD-Pipeline)
+- **Maintainer:** [Siddhesh-1008](https://github.com/Siddhesh-1008)
 
-This copy retains the upstream project structure and application artifacts, with repository-specific documentation and identity/configuration references adjusted. Refer to the upstream repository for original project history.
+The project is adapted from a public codebase. Original authorship of upstream components remains with their respective creators.
