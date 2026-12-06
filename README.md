@@ -6,7 +6,7 @@ This repository contains a customized DevOps CI/CD project for static website co
 
 The project demonstrates a CI/CD workflow for packaging a static web application into a Docker image and deploying it to Kubernetes. Its configuration files cover Jenkins pipeline automation, Docker image creation, Terraform-based AWS EC2 security-group/instance provisioning, Kubernetes Deployment and LoadBalancer Service resources, and Nginx static-file serving.
 
-**Repository status:** The upstream repository contains 84 tracked files, including frontend build assets and Terraform configuration. This customized repository currently contains only the README, Jenkinsfile, and Kubernetes Deployment manifest; the remaining source files have not yet been copied. No commands, builds, tests, or deployments have been run. The upstream Terraform state backup is intentionally excluded for security. This is a source-copy/customization task, not a claim of a completed or verified deployment.
+**Repository status:** The core project configuration files are present, including the Dockerfile, Nginx configuration, Jenkins pipeline, Kubernetes manifests, and Terraform files. The static frontend build directory (`dist/`) and its assets have not yet been transferred. No commands, builds, tests, or deployments have been run. The Terraform state backup is intentionally excluded for security. This is a source-copy/customization task, not a claim of a completed or verified deployment.
 
 ## Architecture represented by the configuration
 
@@ -28,7 +28,7 @@ Amazon EKS, Docker Hub, Grafana, and Prometheus are mentioned in the source proj
 
 ## Upstream project structure (reference)
 
-The following describes the upstream project layout; not all of these files have been transferred into this repository yet.
+The following describes the intended project layout; the `dist/` frontend assets are still pending transfer.
 
 ## Repository structure
 
